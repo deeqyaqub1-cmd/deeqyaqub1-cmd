@@ -1,6 +1,6 @@
 # Hey, I'm Deeq 👋
 
-Solo founder building **HyperStack** — typed graph memory for AI agents.
+Solo founder building **HyperStack** -typed graph memory for AI agents.
 
 ## What I'm Building
 
@@ -8,12 +8,12 @@ Most agent memory tools use LLMs to extract relationships. That means hallucinat
 
 **HyperStack is different.** Agents explicitly define typed relationships in a knowledge graph they can branch, diff, merge, and time-travel through — like Git, but for memory.
 
-- 🔗 **Exact typed relations** — `blocks→deploy` returns only what blocks deploy. Deterministic. No hallucination.
-- 🌿 **Git-style branching** — fork memory, experiment, merge or discard
-- 🕐 **Time-travel** — reconstruct the full graph at any past timestamp
-- 🔍 **Provenance** — every card tracks confidence, truthStratum, verifiedBy, sourceAgent
-- 🤝 **Cross-framework** — works with Cursor, Claude, LangGraph, or any agent stack
-- 🏠 **Self-hostable** — one Docker command, point at your own Postgres + optional Ollama for fully local embeddings
+-  **Exact typed relations** — `blocks→deploy` returns only what blocks deploy. Deterministic. No hallucination.
+-  **Git-style branching** — fork memory, experiment, merge or discard
+-  **Time-travel** — reconstruct the full graph at any past timestamp
+-  **Provenance** — every card tracks confidence, truthStratum, verifiedBy, sourceAgent
+-  **Cross-framework** — works with Cursor, Claude, LangGraph, or any agent stack
+-  **Self-hostable** — one Docker command, point at your own Postgres + optional Ollama for fully local embeddings
 
 ## Packages
 
@@ -51,8 +51,7 @@ docker run -d -p 3000:3000 \
 
 ## Links
 
-🌐 [cascadeai.dev](https://cascadeai.dev) · 📦 [Self-hosting guide](https://github.com/deeqyaqub1-cmd/hyperstack-core/blob/main/SELF_HOSTING.md) · 📧 deeq.yaqub1@gmail.com
+🌐 [cascadeai.dev](https://cascadeai.dev) · 📦 [Self-hosting guide](https://github.com/deeqyaqub1-cmd/hyperstack-core/blob/main/SELF_HOSTING.md) · 
 
 ---
 
-*$0 MRR → building in public. Product: 9/10. Distribution: 4/10 and climbing.*
